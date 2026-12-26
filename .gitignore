@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.dat
+*.out
+*.obj
+*.layout
+*.depend
+.vscode/
